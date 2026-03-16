@@ -1,0 +1,60 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# API keys / secrets (catch-all patterns)
+**/secrets/
+**/credentials/
+*.key
+*.pem
+
+# Python
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+application/venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Node
+node_modules/
+
+# Truffle / Blockchain
+build/
+
+# Ganache persistent data
+ganache_data/
+
+# Docker
+*.log
+
+# Deployment configs (may contain sensitive info)
+deployment_config.json
+
+# Large binaries / installers (should not be in git)
+*.msi
+*.exe
+*.pdf
+*.docx
+*.pptx
+
+# Misc
+*.resolved
